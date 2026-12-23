@@ -53,4 +53,3 @@ Optimized Dijkstra with early termination for map routing.
 - 📍 **Location:** Cairo, Egypt
 - 📞 **Phone:** +20 115 566 3569
 - 💼 **LinkedIn:** [Youssef Hamdy](https://www.linkedin.com/in/youssef-hamdy-a498b2366)
-- 💻 **GitHub:** [youssefhamdy7dev](https://github.com/youssefhamdy7dev)
