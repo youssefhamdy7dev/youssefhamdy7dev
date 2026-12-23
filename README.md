@@ -40,10 +40,12 @@ Sole backend developer. REST APIs + MySQL for portfolios, clinical activities, e
 
 **🎮 Rank Queue | Tournament Ranking System** | Oct 2025 – Present [Side Project]
 Ranking + matchmaking for custom / non-ranked games. Queue join/leave, match creation, rank updates, tournaments, real-time lobby messaging.
+
 🔗 [Rank Queue](https://github.com/youssefhamdy7dev/rank-queue)
 
 **🗺️ Algorithms | Map Routing**
 Optimized Dijkstra with early termination for map routing.
+
 🔗 [Algorithms – Map Routing](https://github.com/youssefhamdy7dev/Algorithms-Map-Routing)
 
 ### 📫 Contact
