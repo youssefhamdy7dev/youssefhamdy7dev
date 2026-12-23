@@ -49,10 +49,8 @@ Optimized Dijkstra with early termination for map routing.
 🔗 [Algorithms – Map Routing](https://github.com/youssefhamdy7dev/Algorithms-Map-Routing)
 
 ### 📫 Contact
-📧 youssefhamdy.dev7@gmail.com
-
-📞 +20 11 5566 3569
-
-💼 [LinkedIn](https://www.linkedin.com/in/youssefhamdy7dev)
-
-💻 [GitHub](https://github.com/youssefhamdy7dev)
+- 📧 **Email:** [youssefhamdy.dev7@gmail.com](mailto:youssefhamdy.dev7@gmail.com)
+- 📍 **Location:** Cairo, Egypt
+- 📞 **Phone:** +20 115 566 3569
+- 💼 **LinkedIn:** [Youssef Hamdy](https://www.linkedin.com/in/youssef-hamdy-a498b2366)
+- 💻 **GitHub:** [youssefhamdy7dev](https://github.com/youssefhamdy7dev)
